@@ -38,10 +38,10 @@
         .main-image img {
             width: 100%;
             height: auto;
-            border: 0 !important;
+            border: 0 !important; /* Stripped the black outline completely */
             display: block;
         }
-
+        
         /* Artist Name Heading */
         h1 {
             font-size: 3.8rem;
@@ -50,20 +50,13 @@
             line-height: 1;
             text-align: center;
         }
-
+        
         /* Biography Text Content Block */
         .bio {
             font-size: 1.25rem;
             margin-bottom: 40px;
-            color: #000000;
-            background-color: #ffffff;
-        }
-        .bio p {
-            margin-bottom: 35px;
-            font-size: 1.15rem;
-            line-height: 1.65;
-            letter-spacing: 0.2px;
             text-align: justify;
+            color: #000000;
         }
 
         /* Universal Responsive Constraints for Audio & Video Embeds */
@@ -78,13 +71,10 @@
         /* Responsive Container specifically tailored to preserve YouTube's 16:9 Aspect Ratio */
         .video-responsive {
             position: relative;
-            padding-bottom: 56.25%;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
             height: 0;
             overflow: hidden;
-            margin-bottom: 35px;
-            border: 1px solid #000000;
-            background-color: #ffffff;
-            box-sizing: border-box;
+            margin-bottom: 20px;
         }
         .video-responsive iframe {
             position: absolute;
@@ -110,3 +100,187 @@
             object-fit: cover;
             border: 1px solid #000000;
             display: block;
+        }
+
+        /* Horizontal rule divider matching your screen structure precisely */
+        hr {
+            border: 0;
+            border-top: 1px solid #000000;
+            width: 100%;
+            margin-bottom: 30px;
+        }
+
+        /* Clean White Navigation Layout featuring centered framed buttons side-by-side */
+        .premium-nav-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            width: 100%;
+            margin-bottom: 20px;
+            box-sizing: border-box;
+        }
+        .premium-btn {
+            display: inline-block;
+            background-color: #ffffff;
+            color: #000000;
+            text-decoration: none;
+            padding: 10px 0;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border: 1px solid #000000;
+            width: 50%;
+            max-width: 220px;
+            text-align: center;
+            font-weight: bold;
+            box-sizing: border-box;
+        }
+
+        /* Mobile Adjustments for Typography Scales */
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2.8rem;
+                margin-bottom: 20px;
+            }
+            .bio {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <main>
+            <!-- Top Main Image Link Setup to Evolution Radio UK -->
+            <div class="main-image">
+                <a href="https://evolutionradio.uk" target="_blank" title="Listen Live on Evolution Radio UK">
+                    <img src="Artists/19a9156d-7175-44a9-98bb-606677c1353d.jpeg" alt="DJ Sonic Profile">
+                </a>
+            </div>
+
+            <!-- Artist Header Name -->
+            <h1>DJ Sonic</h1>
+            
+            <!-- Biography Text Block -->
+            <div class="bio" style="font-family: 'Bodoni 72', 'Didot', 'Bodoni MT', serif; color: #000000; background-color: #ffffff;">
+                <p style="margin-bottom: 35px; font-size: 1.15rem; line-height: 1.65; letter-spacing: 0.2px; text-align: justify;">
+                    With roots tracing back to the mid-90s underground scene, DJ Sonic has spent decades mastering everything from Acid House, Hardcore, and Jungle, to UKG and Drum and Bass. This extensive genre fluidity gives him an innate understanding of the dancefloor, allowing him to read any crowd and seamlessly elevate the energy of any room.
+                </p>
+                
+                <!-- 1. FULL CONTROLS MIXCLOUD STATION ARCHIVE (Scrollable Profile Feed) -->
+                <div style="width: 100%; margin: 0 auto 35px auto; border: 1px solid #000000; overflow: hidden; background-color: #ffffff;">
+                    <iframe 
+                        width="100%" 
+                        height="400" 
+                        src="https://www.mixcloud.com/live/Ten4seven/?utm_medium=share&utm_source=clipboard&utm_content=livestream&utm_term=NDAwMTI0MTNfMTdlNF80ODE4Xzg3Y2NfNjFhZWRkNzlkMDIz" 
+                        frameborder="0" 
+                        allow="autoplay=0; encrypted-media; fullscreen"
+                        style="display: block;">
+                    </iframe>
+                </div>
+
+                <!-- 2. ISOLATED YOUTUBE VIDEOSERIES PLAYER (Responsive aspect-ratio layout block) -->
+                <div class="video-responsive" style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; margin-bottom: 35px; border: 1px solid #000000; background-color: #ffffff;">
+                    <iframe width="560" height="315" 
+                        src="https://www.youtube.com/embed/videoseries?si=z_c7ZlSZljoxzXWj&amp;list=OLAK5uy_ljuf490uBiwyQonUBFjply2AiTMStXYqM" 
+                        title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+
+                <!-- 3. COMPACT REPLAY AUDIO STRIP (Fixed alignment layout) -->
+                <div style="width: 100%; margin-bottom: 35px;">
+                    <iframe 
+                        width="100%" 
+                        height="60" 
+                        src="https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2FTen4seven%2Fsonic-in-the-mix-live-at-evolution-studios-dub-plate-breakbeat-mix%2F&utm_medium=share&utm_source=embed&utm_content=show&utm_term=NDAwMTI0MTNfMTdlNF80ODE4Xzg3Y2NfNjFhZWRkNzlkMDIz"  
+                        frameborder="0" 
+                        allow="encrypted-media; fullscreen; autoplay;" 
+                        style="display: block; border: 1px solid #000000; box-sizing: border-box;">
+                    </iframe>
+                </div>
+
+                <!-- COMPACT REPLAY AUDIO STRIP (Displays the latest Breakbeat Dubplates set cleanly) -->
+                <div style="width: 100%; margin-bottom: 35px;">
+                    <iframe width="100%" 
+                        height="60" 
+                        src="https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2FTen4seven%2Fdj-sonic-ukg-171026%2F&utm_medium=share&utm_source=embed&utm_content=show&utm_term=NDAwMTI0MTNfMTdlNF80ODE4Xzg3Y2NfNjFhZWRkNzlkMDIz" 
+                        frameborder="0" 
+                        allow="encrypted-media; fullscreen; autoplay;"
+                        style="display: block; border: 1px solid #000000; box-sizing: border-box;"></iframe>
+                </div>
+
+                <!-- 4. APPLE MUSIC ALBED (Centered high-contrast module) -->
+                <div style="width: 100%; margin-bottom: 35px;">
+                    <iframe 
+                        allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" 
+                        frameborder="0" 
+                        height="450" 
+                        style="width:100%; max-width:660px; overflow:hidden; border: 1px solid #000000; margin: 0 auto; display: block;" 
+                        sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" 
+                        src="https://embed.music.apple.com/gb/album/bad-reputation-maxi-edition-single/6805577136">
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- The 4 Sub-images organized in a 2x2 grid block -->
+            <div class="numbered-gallery">
+                <img src="Artists/sonic2.JPG" alt="DJ Sonic 2">
+                <img src="Artists/sonic3.JPG" alt="DJ Sonic 3">
+                <img src="Artists/sonic4.JPG" alt="DJ Sonic 4">
+                <img src="Artists/sonic5.JPG" alt="DJ Sonic 5">
+            </div>
+
+            <!-- SOUNDCLOUD EMBED WITH CRISP BLACK OUTLINE -->
+            <div style="width: 100%; margin-bottom: 35px;">
+                <iframe width="100%" height="300" scrolling="no" frameborder="0" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2297087055&color=%23161616&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true" style="border: 1px solid #000000; box-sizing: border-box; display: block;"></iframe>
+                <div style="font-size: 10px; color: #000000; line-break: anywhere; word-break: normal; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: 'Bodoni 72', serif; margin-top: 5px;"><a href="https://soundcloud.com/djsonicevolutionradiouk" title="DJ Sonic (Evolution Radio UK)" target="_blank" style="color: #000000; text-decoration: none;">DJ Sonic (Evolution Radio UK)</a> · <a href="https://soundcloud.com/djsonicevolutionradiouk/sets/bad-reputation-maxi-edition" title="Bad Reputation (Maxi Edition)" target="_blank" style="color: #000000; text-decoration: none;">Bad Reputation (Maxi Edition)</a></div>
+            </div>
+
+            <!-- Lower Music Embed Marketplace Stack (All Made Cleanly Fluid with Uniform Black Borders) -->
+            <div style="width: 100%; margin-bottom: 35px;">
+                <iframe title="deezer-widget" 
+                        src="https://widget.deezer.com/widget/dark/album/1063706281" 
+                        width="100%" 
+                        height="150" frameborder="0" allowtransparency="true" 
+                        allow="encrypted-media; clipboard-write" style="border: 1px solid #000000; box-sizing: border-box; display: block;"></iframe>
+            </div>
+            
+            <div style="width: 100%; margin-bottom: 35px;">
+                <iframe src="https://embed.beatport.com/?id=7393193&type=release" width="100%" height="362" frameborder="0" scrolling="no" style="max-width:600px; border: 1px solid #000000; box-sizing: border-box; display: block; margin: 0 auto;"></iframe>
+            </div>
+
+            <div style="width: 100%; margin-bottom: 35px;">
+                <iframe src="https://embed.tidal.com/albums/555837527" width="100%" height="275" allow="encrypted-media; fullscreen; clipboard-write https://embed.tidal.com; web-share" sandbox="allow-same-origin allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox" title="TIDAL Embed Player" style="max-width: 500px; border: 1px solid #000000; box-sizing: border-box; display: block; margin: 0 auto;"></iframe>
+            </div>
+
+            <div style="width: 100%; margin-bottom: 35px;">
+                <iframe frameborder="0" width="100%" height="240" scrolling="no" src="https://embed.traxsource.com/player/artist/1078317" style="border: 1px solid #000000; box-sizing: border-box; display: block;"></iframe>
+            </div>
+
+            <div style="width: 100%; margin-bottom: 35px;">
+                <iframe src="https://embed.beatport.com/?id=7547032&type=release" 
+                    width="100%" height="362" frameborder="0" 
+                    scrolling="no" style="max-width:600px; border: 1px solid #000000; box-sizing: border-box; display: block;"></iframe>
+            </div>
+            
+            <div style="width: 100%; margin-bottom: 35px;">
+                <iframe id="volumo-iframe-album-1794410" src="https://volumo.com/embedded-player?itemType=album&itemId=1794410&si=hza7Glg9oSrW2ygE&height=331" style="border:1px solid #000000; box-sizing: border-box; width:100%; height:331px; display: block;"><a href="https://volumo.com/album/881453753046-bad-reputation?si=hza7Glg9oSrW2ygE">Bad Reputation by Memz</a></iframe>
+            </div>
+
+            <div style="width: 100%; margin-bottom: 35px;">
+                <iframe data-testid="embed-iframe" src="https://open.spotify.com/embed/artist/1MYl3wTHyErVC9MZ0TuogD?utm_source=generator&si=7ec9482a1390453a" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="border: 1px solid #000000; box-sizing: border-box; display: block;"></iframe>
+            </div>
+            
+            <!-- Horizontal Break Line -->
+            <hr style="border: 0; border-top: 1px solid #000000; margin-bottom: 35px;">
+
+            <!-- Custom Navigation Container with accurate side-by-side active buttons -->
+            <div class="premium-nav-container">
+                <a href="artists.html" class="premium-btn">Artists Roster</a>
+                <a href="foyer.html" class="premium-btn">Foyer Entry</a>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
